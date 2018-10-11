@@ -22,7 +22,7 @@
 | POST | /api/v1/c/<group_id>/ | send message to group |
 
 ## User management
-| HTTP Method | Endpoint | Summary |
-| ----------- | -------- | ----------- |
-| POST | /api/v1/u/login/ | log user in |
+| HTTP Method | Endpoint | Summary | link |
+| ----------- | -------- | ------- | ---- |
+| POST | /api/v1/u/login/ | log user in | [click](https://github.com/whale-net/mchat-core/wiki/-api-v1-u-login-)
 | POST | /api/v1/u/logout/ | log user out |
