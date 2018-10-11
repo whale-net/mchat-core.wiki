@@ -1,5 +1,5 @@
 ### POST - /api/v1/u/login/
-Logs user in. Currently user must login using a JSON payload. See issue #16 about correcting it. Sends
+Logs user in. Currently user must login using a JSON payload. See [issue #16](https://github.com/whale-net/mchat-core/issues/16) about correcting it. Sends
 
 ```
 // saves session cookie in file cookies.txt
