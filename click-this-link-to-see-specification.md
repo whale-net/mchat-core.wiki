@@ -1,1 +1,0 @@
-# click [here](https://github.com/whale-net/mchat-core/wiki/API-v1-Specification)
